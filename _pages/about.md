@@ -32,7 +32,7 @@ My research interests mainly include:
   <div style="flex: 1 1 360px;">
     <strong>LEGEND: A Language-Aligned EEG Foundation Model with Flow Matching Latent Denoising</strong><br>
     <strong>Yiyu Gui</strong>, Mingzhi Chen, and Guibo Luo*.<br>
-     MICCAI 2026 Oral / <a href="to be updated">paper(to be updated)</a> / <a href="https://github.com/5GYYYYY/LEGEND">Code</a>
+     MICCAI 2026 Oral / <a href="https://papers.miccai.org/miccai-2026/paper/3568_paper.pdf">Paper</a> / <a href="https://github.com/5GYYYYY/LEGEND">Code</a>
   </div>
 </div>
 
