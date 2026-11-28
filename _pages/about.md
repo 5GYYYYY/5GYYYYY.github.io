@@ -31,7 +31,7 @@ My research interests mainly include:
   <img src="/images/publications/braincot-neurips2026.png" alt="BrainCoT overview figure" style="width: 240px; max-width: 100%; border-radius: 3px; border: 1px solid #F0F8FF;">
   <div style="flex: 1 1 360px;">
     <strong>BrainCoT: A Multi-Task Zero-Shot Brain Signal Foundation Model with Neurometric-Anchored Chain-of-Thought Reasoning</strong><br>
-    Mingzhi Chen, <strong>Yiyu Gui</strong>, Guibo Luo* and Yuchao Yang*.<br>
+    <strong>Yiyu Gui</strong>, Mingzhi Chen, Guibo Luo* and Yuchao Yang*.<br>
     NeurIPS 2026 / <a href="https://arxiv.org/abs/2611.09082">Paper</a> / <a href="https://github.com/5GYYYYY/BrainCoT">Code</a>
   </div>
 </div>
