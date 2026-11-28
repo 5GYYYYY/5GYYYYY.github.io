@@ -28,6 +28,17 @@ My research interests mainly include:
 # Publications
 
 <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; margin: 1.2rem 0 1.8rem 0;">
+  <img src="/images/publications/braincot-neurips2026.png" alt="BrainCoT overview figure" style="width: 240px; max-width: 100%; border-radius: 3px; border: 1px solid #F0F8FF;">
+  <div style="flex: 1 1 360px;">
+    <strong>BrainCoT: A Multi-Task Zero-Shot Brain Signal Foundation Model with Neurometric-Anchored Chain-of-Thought Reasoning</strong><br>
+    Mingzhi Chen, <strong>Yiyu Gui</strong>, Guibo Luo* and Yuchao Yang*.<br>
+    NeurIPS 2026 / <a href="https://arxiv.org/abs/2611.09082">Paper</a> / <a href="https://github.com/5GYYYYY/BrainCoT">Code</a>
+  </div>
+</div>
+
+---
+
+<div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; margin: 1.2rem 0 1.8rem 0;">
   <img src="/images/publications/legend.png" alt="LEGEND overview figure" style="width: 240px; max-width: 100%; border-radius: 3px; border: 1px solid #F0F8FF;">
   <div style="flex: 1 1 360px;">
     <strong>LEGEND: A Language-Aligned EEG Foundation Model with Flow Matching Latent Denoising</strong><br>
